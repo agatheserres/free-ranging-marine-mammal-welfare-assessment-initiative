@@ -63,6 +63,10 @@ Welfare compromise (WC): A, B, C or D.
 
 Welfare enhancement (WE): 0, +, ++ or +++.
 
+## How to use this framework
+
+Practical field-monitoring documents and source publications are available in the [WAT-SC how-to guidelines](./wat-sc/how-to-guidelines/README.md).
+
 ## Limitations and considerations
 
 The framework is designed to be updated as scientific knowledge, monitoring techniques and technologies advance. It also remains open to refinement as further evidence becomes available. Before adaptation or use in another species or context, the appropriateness of its parameters, measurement approaches and scoring procedures should be reviewed.
