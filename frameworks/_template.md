@@ -11,21 +11,29 @@
 - **Setting or context:** [As stated by the source]
 - **Primary source:** [Publication, official website, or documentation link]
 
-## Purpose and scope
+## Framework description
 
-[What the framework is intended to assess, and its stated scope.]
+[What the framework is, what it assesses, and its stated scope.]
+
+## Principles and goals
+
+[Summarize the principles and goals stated by the framework developers or sources.]
 
 ## Assessment approach
 
-[Summarize the assessment process and indicators. Link to the source material.]
+[Describe the assessment process and indicators. Link to the source material.]
 
 ## Evidence and validation
 
 [Summarize evidence reported by the developers or in publications. Be specific about what was evaluated; do not describe indicators as validated unless the cited evidence supports that wording.]
 
-## Using this framework
+## How to use this framework
 
-[Summarize prerequisites, data collection, interpretation, or other practical guidance from the source.]
+[Provide source-based, practical steps for applying the framework. Include prerequisites, data collection, interpretation, and reporting where the sources address them.]
+
+## Useful tools and materials
+
+[List tools, software, protocols, forms, or other materials that support use of this framework. For each, include its purpose and a direct source link.]
 
 ## Limitations and considerations
 
