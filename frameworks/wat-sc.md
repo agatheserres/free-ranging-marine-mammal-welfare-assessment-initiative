@@ -67,3 +67,8 @@ Welfare enhancement (WE): 0, +, ++ or +++.
 
 The framework is designed to be updated as scientific knowledge, monitoring techniques and technologies advance. It also remains open to refinement as further evidence becomes available. Before adaptation or use in another species or context, the appropriateness of its parameters, measurement approaches and scoring procedures should be reviewed.
 
+## Sources
+
+- Serres A, Platto S and Li S (2024). [Selection of parameters to assess the welfare of free-ranging Indo-Pacific humpback dolphins using expert opinion survey](https://doi.org/10.1002/aqc.4091). Describes the first development stage: a three-round expert process that selected 31 welfare parameters and considered practical data-collection methods.
+- Serres A, Boys RM, Beausoleil NJ, Platto S, Delfour F and Li S (2024). [The First Standardized Scoring System to Assess the Welfare of Free-Ranging Indo-Pacific Humpback Dolphins (*Sousa chinensis*)](https://doi.org/10.1002/aqc.70004). Describes a preliminary Five Domains scoring system, including welfare-status and welfare-alerting parameters and separate welfare-compromise and welfare-enhancement grades; measurement thresholds and reliability testing remain future steps.
+
