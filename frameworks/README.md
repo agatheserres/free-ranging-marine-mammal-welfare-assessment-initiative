@@ -4,9 +4,9 @@ This catalog links to individual profiles for welfare assessment frameworks and 
 
 ## Profiles
 
-- [Welfare Assessment Tool for Small Cetaceans (WAT-SC)](./wat-sc.md) — placeholder; details and sources not yet added.
-- [Welfare Assessment Tool for Wild Cetaceans (WATWC)](./watwc.md) — placeholder; details and sources not yet added.
-- [Applying Animal Welfare Science to Cetacean Stranding Events](./cetacean-stranding-events.md) — placeholder; details and sources not yet added.
+- [Welfare Assessment Tool for Small Cetaceans (WAT-SC)](./wat-sc.md) — basic framework description added; primary sources and protocols pending.
+- [Welfare Assessment Tool for Wild Cetaceans (WATWC)](./watwc.md) — basic framework description added; primary sources and protocol pending.
+- [Applying Animal Welfare Science to Cetacean Stranding Events](./cetacean-stranding-events.md) — basic framework description added; primary sources and guidance pending.
 
 Use the [profile template](./_template.md) when adding more frameworks or tools.
 
