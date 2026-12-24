@@ -8,9 +8,8 @@ This initiative brings together information about welfare assessment frameworks 
 
 ## What you'll find
 
-- **[Framework catalog](frameworks/README.md):** one profile per framework or tool, linked from a catalog.
-- **[Guidance](guidance/README.md):** practical information for selecting and using assessment tools.
-- **[Resources](resources/README.md):** relevant publications, websites, software, and other resources.
+- **[Framework catalog](frameworks/README.md):** one profile per framework or tool, including its description, principles, goals, assessment approach, how-to guidance, and related tools or materials.
+- **[Resources](resources/README.md):** publications, websites, software, and other resources relevant across frameworks.
 
 ## How to use this project
 
@@ -22,4 +21,4 @@ Frameworks and supporting evidence can change. Profiles should identify the sour
 
 ## Project status
 
-The project structure is being established. Framework profiles and guidance will be added as source materials are collected and reviewed.
+The project structure is being established. Framework profiles will be added as source materials are collected and reviewed.
