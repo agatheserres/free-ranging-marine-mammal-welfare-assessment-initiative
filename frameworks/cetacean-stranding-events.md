@@ -3,7 +3,7 @@
 
 ## At a glance
 
-- **Status:** Welfare-science approach for stranding response; source review pending
+- **Status:** Welfare-science approach for stranding response; initial sources added, full source review pending
 - **Version:** Not yet checked
 - **Last checked:** 2026-12-24
 - **Species or context covered:** Stranded cetaceans 
@@ -42,6 +42,14 @@ The approach applies animal welfare science to stranding response decisions. Its
 
 
 ## Sources
+
+The following publications inform the welfare concepts, candidate indicators, and response considerations for stranded cetaceans:
+
+- Boys et al. (2022). [Fundamental concepts, knowledge gaps and key concerns relating to welfare and survival of stranded cetaceans](https://doi.org/10.3390/d14050338). Reviews core concepts and identifies knowledge gaps and concerns relevant to welfare and survival.
+- Boys et al. (2022). [Identification of potential welfare and survival indicators for stranded cetaceans through international, interdisciplinary expert opinion](https://doi.org/10.1098/rsos.220646). Identifies potential indicators and considers their value and practicality.
+- Boys et al. (2022). [Evaluating potential cetacean welfare indicators from video of live stranded long-finned pilot whales](https://doi.org/10.3390/ani12141861). Evaluates potential welfare indicators using video of a live stranding.
+- Boys et al. (2023). [Assessing animal welfare during a stranding of pygmy killer whales (*Feresa attenuata*)](https://doi.org/10.1111/mms.13029). Applies welfare assessment to a stranding case study.
+- Boys et al. (2023). [Why do marine mammals strand on land and how can humans help?](https://doi.org/10.3389/frym.2023.901402). Accessible overview of strandings and ways people can help.
 
 
 ## Change history

@@ -30,3 +30,8 @@ The framework aims to:
 
 The framework is expert-based and considers threats such as ship strikes, entanglement, pollution and disturbance. It examines effects across physical, behavioural and inferred affective domains.
 
+## Sources
+
+- Nicol C, Bejder L, Green L, Johnson C, Keeling L, Noren D, Van der Hoop J and Simmonds M (2020). [Anthropogenic Threats to Wild Cetacean Welfare and a Tool to Inform Policy in This Area](https://doi.org/10.3389/fvets.2020.00057). Describes the iterative development, pilot testing and refinement of the WATWC, including assessment of vessel-traffic impacts on Southern Resident killer whales.
+- Rae F, Nicol C and Simmonds MP (2023). [Expert assessment of the impact of ship-strikes on cetacean welfare using the Welfare Assessment Tool for Wild Cetaceans](https://doi.org/10.1017/awf.2023.7). Applies the WATWC to expert assessments of hypothetical ship-strike cases involving humpback whales and discusses welfare severity across the Five Domains.
+
