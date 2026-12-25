@@ -65,7 +65,7 @@ Welfare enhancement (WE): 0, +, ++ or +++.
 
 ## How to use this framework
 
-Practical field-monitoring documents and source publications are available in the [WAT-SC how-to guidelines](./how-to-guidelines/README.md).
+Practical field-monitoring documents and source publications are available in the [WAT-SC How-to-Guidelines](./How-to-Guidelines/README.md).
 
 ## Limitations and considerations
 

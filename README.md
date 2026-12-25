@@ -8,8 +8,8 @@ The Free-ranging Marine Mammal Welfare Assessment initiative was created to prov
 
 ## What you'll find
 
-- **[Framework catalog](frameworks/README.md):** one profile per framework or tool, including its description, principles, goals, assessment approach, how-to guidance, and related tools or materials.
-- **[Resources](resources/README.md):** publications, websites, software, and other resources relevant across frameworks.
+- **[Framework catalog](Frameworks/README.md):** one profile per framework or tool, including its description, principles, goals, assessment approach, how-to guidance, and related tools or materials.
+- **[Resources](Resources/README.md):** publications, websites, software, and other resources relevant across frameworks.
 
 ## How to use this project
 
